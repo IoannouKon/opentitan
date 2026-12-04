@@ -526,8 +526,15 @@ module pinmux
     logic [AlignedMuxSize-1:0] mio_mux_legal;
     assign mio_mux_legal = mio_mux & AlignedMuxSize'(MioPeriphInselLegal[k]);
 
-    // Index using configured insel.
-    assign mio_to_periph_o[k] = mio_mux_legal[mio_periph_insel[k]];
+    // Route directly from the compact index; keep CSR readback decoded.
+    localparam int NumChoices = $countones(MioPeriphInselLegal[k]);
+    logic [NumChoices-1:0] compact_data;
+    for (genvar j = 0; j < NumChoices; j++) begin : gen_choice
+      localparam int Sel = sel_decode(SelMaskWidth'(MioPeriphInselLegal[k]), j);
+      assign compact_data[j] = mio_mux_legal[Sel];
+    end
+    assign mio_to_periph_o[k] = (int'(gen_mio_periph_insel[k].idx_q) < NumChoices) ?
+        compact_data[gen_mio_periph_insel[k].idx_q] : mio_mux_legal[0];
   end
 
   //////////////////////
@@ -546,14 +553,28 @@ module pinmux
     assign periph_data_mux_legal = periph_data_mux & $bits(periph_data_mux)'(MioOutselLegal[k]);
     assign periph_oe_mux_legal   = periph_oe_mux & $bits(periph_oe_mux)'(MioOutselLegal[k]);
 
+    // Route directly from compact storage. Preserve the decoded-zero fallback.
+    localparam int NumChoices = $countones(MioOutselLegal[k]);
+    logic [NumChoices-1:0] compact_data, compact_oe;
+    logic selected_data, selected_oe;
+    for (genvar j = 0; j < NumChoices; j++) begin : gen_choice
+      localparam int Sel = sel_decode(SelMaskWidth'(MioOutselLegal[k]), j);
+      assign compact_data[j] = periph_data_mux_legal[Sel];
+      assign compact_oe[j]   = periph_oe_mux_legal[Sel];
+    end
+    assign selected_data = (int'(gen_mio_outsel[k].idx_q) < NumChoices) ?
+        compact_data[gen_mio_outsel[k].idx_q] : periph_data_mux_legal[0];
+    assign selected_oe = (int'(gen_mio_outsel[k].idx_q) < NumChoices) ?
+        compact_oe[gen_mio_outsel[k].idx_q] : periph_oe_mux_legal[0];
+
     // Check individual sleep enable status bits
     assign mio_out[k] = reg2hw.mio_pad_sleep_status[k].q ?
                         mio_out_retreg_q[k]              :
-                        periph_data_mux_legal[mio_outsel[k]];
+                        selected_data;
 
     assign mio_oe[k]  = reg2hw.mio_pad_sleep_status[k].q ?
                         mio_oe_retreg_q[k]               :
-                        periph_oe_mux_legal[mio_outsel[k]];
+                        selected_oe;
 
     // latch state when going to sleep
     // 0: drive low
