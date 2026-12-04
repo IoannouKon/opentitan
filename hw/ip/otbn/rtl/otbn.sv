@@ -947,7 +947,30 @@ module otbn
     end
   end
 
-  assign hw2reg.status.d = status_q;
+  status_e status_report_d, status_report_q;
+
+  always_comb begin
+    status_report_d = StatusLocked;
+    unique case (status_report_q)
+      StatusIdle, StatusBusyExecute, StatusBusySecWipeDmem, StatusBusySecWipeImem,
+      StatusBusySecWipeInt, StatusPaused: begin
+        status_report_d = (status_q == StatusLocked && busy_secure_wipe && !locking) ?
+                          StatusBusySecWipeInt : status_q;
+      end
+      StatusLocked: status_report_d = StatusLocked;
+      default: status_report_d = StatusLocked;
+    endcase
+  end
+
+  always_ff @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) begin
+      status_report_q <= StatusBusySecWipeInt;
+    end else begin
+      status_report_q <= status_report_d;
+    end
+  end
+
+  assign hw2reg.status.d  = status_report_d;
   assign hw2reg.status.de = 1'b1;
 
   // Only certain combinations of the state variable {locking, busy_execute_d,
