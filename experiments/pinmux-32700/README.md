@@ -75,3 +75,14 @@ waveforms, tool binaries and private credentials are intentionally excluded.
 Upstream partition/follower and FPV work (#32794, #32811, #32690) must be coordinated
 before porting. No pipeline stages, REGWEN ownership or lifecycle-control logic is modified.
 No PR or issue comment is created by publishing this research branch.
+
+## Additional active-assertion verification
+
+PASS: 836 independent direct SVA instances monitor index validity, effective legality,
+legal-write effect and illegal/no-write hold in the complete production hierarchy.
+The run also completes all 36562 functional checks. A deliberately failing runtime
+assertion control is detected, and assertion code is present in generated C++.
+The official pinned macros remain disabled under Verilator; this is independent
+verification, not an official FPV/UVM pass. See assertion-verification.json and the
+companion kit's assertion_sim_v3.py. Early monitor errors (generated alias history and
+missing legal-mask padding) were corrected without changing production RTL.

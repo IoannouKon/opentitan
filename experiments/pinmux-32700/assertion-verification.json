@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "positive_exit": 0,
+  "negative_control_detected": true,
+  "negative_exit": 1,
+  "assertion_instances": 836,
+  "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim.",
+  "method": "836 direct SVA instances with unrolled hierarchical references and padded 128-bit legal masks; pinned official macros remain disabled under Verilator.",
+  "bench_sha256": "542569c0e95dfd5fac2442665d68c624d192763b64a3fbd66ab7cc62dd8ab4e0",
+  "positive_log_sha256": "14aac77e2c7bce7970b1a90ebfc028661e58b40f50af886ee2d003ddf2777814",
+  "negative_log_sha256": "94ffcd3cc98f305808f7113088c5da986033674b1af126986b984ac9f0f48e70"
+}
