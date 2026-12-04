@@ -23,11 +23,13 @@ module otbn_controller
 
   input  logic start_i,   // start the processing at address zero
   output logic locking_o, // Controller is in or is entering the locked state
+  output logic locking_status_o, // Reporting-only lock indication
   input  logic err_bit_clear_i,
 
   input prim_mubi_pkg::mubi4_t fatal_escalate_en_i,
   input prim_mubi_pkg::mubi4_t recov_escalate_en_i,
   input prim_mubi_pkg::mubi4_t rma_req_i,
+  input logic rma_wipe_start_i,
   output controller_err_bits_t err_bits_o,
   output logic                 recoverable_err_o,
 
@@ -431,6 +433,9 @@ module otbn_controller
   // `secure_wipe_req_o`, which is high for post-execution secure wipes.
   assign locking_o = (state_d == OtbnStateLocked) & (~(secure_wipe_running_i | secure_wipe_req_o) |
                                                      urnd_reseed_err_i | mubi_err_d);
+
+  // Preserve the hardware lock timing while excluding accepted RMA wipe entry from reporting.
+  assign locking_status_o = locking_o & ~rma_wipe_start_i;
 
   assign start_secure_wipe = executing & (done_complete | err);
 

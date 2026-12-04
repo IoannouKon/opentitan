@@ -143,6 +143,7 @@ module otbn
   logic wfi_pending;
   logic wfi_resume_d, wfi_resume_q;
   logic done, done_core, locking, locking_q;
+  logic locking_status;
   logic busy_secure_wipe;
   logic init_sec_wipe_done_d, init_sec_wipe_done_q;
   logic illegal_bus_access_d, illegal_bus_access_q;
@@ -947,7 +948,17 @@ module otbn
     end
   end
 
-  assign hw2reg.status.d = status_q;
+  // Align the reporting-only deferral with the existing STATUS pipeline.
+  logic status_lock_deferred_q;
+  always_ff @(posedge clk_i or negedge rst_ni) begin
+    if (!rst_ni) begin
+      status_lock_deferred_q <= 1'b0;
+    end else begin
+      status_lock_deferred_q <= locking & ~locking_status;
+    end
+  end
+
+  assign hw2reg.status.d = status_lock_deferred_q ? StatusBusySecWipeInt : status_q;
   assign hw2reg.status.de = 1'b1;
 
   // Only certain combinations of the state variable {locking, busy_execute_d,
@@ -1212,6 +1223,7 @@ module otbn
     .start_i                     (start_q),
     .done_o                      (done_core),
     .locking_o                   (locking),
+    .locking_status_o            (locking_status),
     .secure_wipe_running_o       (busy_secure_wipe),
 
     .err_bits_o                  (core_err_bits),

@@ -53,6 +53,8 @@ module otbn_start_stop_control
   input   logic secure_wipe_req_i,
   output  logic secure_wipe_ack_o,
   output  logic secure_wipe_running_o,
+  // Reporting-only pulse when an idle RMA request starts an internal wipe.
+  output  logic rma_wipe_start_o,
   output  logic done_o,
 
   output logic       sec_wipe_wdr_o,
@@ -531,6 +533,10 @@ module otbn_start_stop_control
   assign rma_ack_o = rma_ack_q;
 
   assign secure_wipe_running_o = secure_wipe_running_q;
+
+  assign rma_wipe_start_o = rma_request &&
+                           (state_q == OtbnStartStopStateHalt) &&
+                           (state_d == OtbnStartStopSecureWipeWdrUrnd);
 
   `ASSERT(StartStopStateValid_A,
       state_q inside {OtbnStartStopStateInitial,

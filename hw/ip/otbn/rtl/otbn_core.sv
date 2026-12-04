@@ -52,6 +52,7 @@ module otbn_core
   input  logic start_i,   // start the operation
   output logic done_o,    // operation done
   output logic locking_o, // The core is in or is entering the locked state
+  output logic locking_status_o, // Reporting-only lock indication
   output logic secure_wipe_running_o, // the core is securely wiping its internal state
 
   output core_err_bits_t err_bits_o,  // valid when done_o is asserted
@@ -348,6 +349,7 @@ module otbn_core
   logic [31:0] insn_cnt;
 
   logic secure_wipe_req, secure_wipe_ack;
+  logic rma_wipe_start;
 
   logic sec_wipe_wdr_d, sec_wipe_wdr_q;
   logic sec_wipe_wdr_urnd_d, sec_wipe_wdr_urnd_q;
@@ -436,6 +438,7 @@ module otbn_core
     .secure_wipe_req_i (secure_wipe_req),
     .secure_wipe_ack_o (secure_wipe_ack),
     .secure_wipe_running_o,
+    .rma_wipe_start_o(rma_wipe_start),
     .done_o,
 
     .sec_wipe_wdr_o      (sec_wipe_wdr_d),
@@ -591,11 +594,13 @@ module otbn_core
 
     .start_i         (controller_start),
     .locking_o,
+    .locking_status_o,
     .err_bit_clear_i (start_i),
 
     .fatal_escalate_en_i(controller_fatal_escalate_en),
     .recov_escalate_en_i(controller_recov_escalate_en),
     .rma_req_i,
+    .rma_wipe_start_i(rma_wipe_start),
     .err_bits_o         (controller_err_bits),
     .recoverable_err_o,
 

@@ -82,6 +82,7 @@ module otbn_top_sim (
     .start_i                     ( otbn_start_r               ),
     .done_o                      ( otbn_done                  ),
     .locking_o                   (                            ),
+    .locking_status_o            (                            ),
     .secure_wipe_running_o       ( secure_wipe_running        ),
 
     .err_bits_o                  ( core_err_bits              ),
