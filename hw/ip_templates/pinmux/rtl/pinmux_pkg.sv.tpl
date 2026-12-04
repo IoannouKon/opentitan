@@ -131,7 +131,7 @@ package pinmux_pkg;
     for (int unsigned i = 0; i < SelMaskWidth; i++) begin
       if (legal[i]) begin
         if (value == i) begin
-          sel_encode = rank;
+          sel_encode |= rank;
         end
         rank++;
       end
@@ -146,7 +146,7 @@ package pinmux_pkg;
     for (int unsigned i = 0; i < SelMaskWidth; i++) begin
       if (legal[i]) begin
         if (idx == rank) begin
-          sel_decode = i;
+          sel_decode |= i;
         end
         rank++;
       end
