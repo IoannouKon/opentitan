@@ -29,8 +29,9 @@ The original storage and area results are independently confirmed: 1063 to 400 s
 FFs, 2981 to 2318 total FFs, and 29147.748 to 24673.362 um^2 area-only mapping (15.35%).
 
 A2 is the preferred additional RTL review candidate in this limited library/flow:
-two changed accumulator assignments per package/template, 79.002 um^2 (0.312%) less
-area than the prototype in each measured mapping flow. In timing-driven mapping,
+two changed accumulator assignments per package/template, with 79.002 um^2 less
+area in each mapping flow: 0.320% area-only and 0.312% timing-driven, relative to
+the prototype in the corresponding flow. In timing-driven mapping,
 selector routing improves from 0.64704 to 0.59202 ns while CSR capture changes from
 0.65891 to 0.67388 ns. Worst setup slack differs by just 0.00070 ns; this tiny difference
 is not meaningful production timing evidence. Do not equate greater logic depth with
