@@ -1,0 +1,110 @@
+{
+  "baseline": {
+    "mapped_DFF_count": 2981,
+    "sequential_leakage_proxy_uW": 256.066450158,
+    "combinational_leakage_proxy_uW": 286.862736419,
+    "library_scalar_leakage_proxy_uW": 542.929186577,
+    "DFF_clock_pin_capacitance_fF": 2905.4045309999997,
+    "clock_pin_charging_proxy_uW": 439.44243531375,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "optimized": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 271.95267989100006,
+    "library_scalar_leakage_proxy_uW": 470.914561599,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "A": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 271.02513918500006,
+    "library_scalar_leakage_proxy_uW": 469.987020893,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "B": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 274.91336548000004,
+    "library_scalar_leakage_proxy_uW": 473.875247188,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "C": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 271.72487287,
+    "library_scalar_leakage_proxy_uW": 470.686754578,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "A2": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 270.472798272,
+    "library_scalar_leakage_proxy_uW": 469.43467997999994,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "baseline_buffered": {
+    "mapped_DFF_count": 2981,
+    "sequential_leakage_proxy_uW": 256.066450158,
+    "combinational_leakage_proxy_uW": 304.34980375,
+    "library_scalar_leakage_proxy_uW": 560.4162539079999,
+    "DFF_clock_pin_capacitance_fF": 2905.4045309999997,
+    "clock_pin_charging_proxy_uW": 439.44243531375,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "optimized_buffered": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 287.236866593,
+    "library_scalar_leakage_proxy_uW": 486.19874830099997,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "A_buffered": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 286.762498891,
+    "library_scalar_leakage_proxy_uW": 485.72438059899997,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "B_buffered": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 293.32159661000003,
+    "library_scalar_leakage_proxy_uW": 492.283478318,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "C_buffered": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 290.163451698,
+    "library_scalar_leakage_proxy_uW": 489.125333406,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  },
+  "A2_buffered": {
+    "mapped_DFF_count": 2318,
+    "sequential_leakage_proxy_uW": 198.96188170799996,
+    "combinational_leakage_proxy_uW": 285.79788159000003,
+    "library_scalar_leakage_proxy_uW": 484.759763298,
+    "DFF_clock_pin_capacitance_fF": 2258.257146,
+    "clock_pin_charging_proxy_uW": 341.5613933325001,
+    "assumptions": "Both clock domains continuously at 125MHz, 1.1V, TT25C. Clock-pin charging proxy C*V^2*f only; excludes internal power, wiring, CTS, gating and other switching. Scalar leakage sum is not state-conditioned silicon power. Neither is total power."
+  }
+}

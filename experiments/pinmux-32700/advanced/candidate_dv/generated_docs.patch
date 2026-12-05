@@ -1,0 +1,78 @@
+--- a/hw/top_earlgrey/ip_autogen/pinmux/doc/registers.md
++++ b/hw/top_earlgrey/ip_autogen/pinmux/doc/registers.md
+@@ -974,4 +974,4 @@
+-|  Bits  |  Type  |     Reset     | Name   | Description                                                                                                                                                                                         |
+-|:------:|:------:|:-------------:|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:6  |        |               |        | Reserved                                                                                                                                                                                            |
+-|  5:0   |   rw   | see Instances | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Selecting a pad that is not legal for this peripheral input ties it constantly to zero. |
++|  Bits  |  Type  |     Reset     | Name   | Description                                                                                                                                                                                                                    |
++|:------:|:------:|:-------------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
++|  31:6  |        |               |        | Reserved                                                                                                                                                                                                                       |
++|  5:0   |   rw   | see Instances | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Writes of a pad that is not legal for this peripheral input are ignored and the register keeps its previous value. |
+@@ -1141,4 +1141,10 @@
+-|  Bits  |  Type  |     Reset     | Name   | Description                                                                                                                                                                                                                    |
+-|:------:|:------:|:-------------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:7  |        |               |        | Reserved                                                                                                                                                                                                                       |
+-|  6:0   |   rw   | see Instances | OUT    | 0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z, >=3: peripheral outputs (i.e., add 3 to the native peripheral pad index). Selecting a peripheral output that is not legal for this pad puts the pad into high-Z. |
++|  Bits  |  Type  |     Reset     | Name                    |
++|:------:|:------:|:-------------:|:------------------------|
++|  31:7  |        |               | Reserved                |
++|  6:0   |   rw   | see Instances | [OUT](#mio_outsel--out) |
++
++### MIO_OUTSEL . OUT
++0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z,
++>=3: peripheral outputs (i.e., add 3 to the native peripheral pad index).
++Writes of a peripheral output that is not legal for this pad are ignored
++and the register keeps its previous value.
+--- a/hw/top_darjeeling/ip_autogen/pinmux/doc/registers.md
++++ b/hw/top_darjeeling/ip_autogen/pinmux/doc/registers.md
+@@ -578,4 +578,4 @@
+-|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                         |
+-|:------:|:------:|:-------:|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:4  |        |         |        | Reserved                                                                                                                                                                                            |
+-|  3:0   |   rw   |   0x0   | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Selecting a pad that is not legal for this peripheral input ties it constantly to zero. |
++|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                                                    |
++|:------:|:------:|:-------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
++|  31:4  |        |         |        | Reserved                                                                                                                                                                                                                       |
++|  3:0   |   rw   |   0x0   | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Writes of a pad that is not legal for this peripheral input are ignored and the register keeps its previous value. |
+@@ -647,4 +647,10 @@
+-|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                                                    |
+-|:------:|:------:|:-------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:3  |        |         |        | Reserved                                                                                                                                                                                                                       |
+-|  2:0   |   rw   |   0x2   | OUT    | 0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z, >=3: peripheral outputs (i.e., add 3 to the native peripheral pad index). Selecting a peripheral output that is not legal for this pad puts the pad into high-Z. |
++|  Bits  |  Type  |  Reset  | Name                    |
++|:------:|:------:|:-------:|:------------------------|
++|  31:3  |        |         | Reserved                |
++|  2:0   |   rw   |   0x2   | [OUT](#mio_outsel--out) |
++
++### MIO_OUTSEL . OUT
++0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z,
++>=3: peripheral outputs (i.e., add 3 to the native peripheral pad index).
++Writes of a peripheral output that is not legal for this pad are ignored
++and the register keeps its previous value.
+--- a/hw/top_englishbreakfast/ip_autogen/pinmux/doc/registers.md
++++ b/hw/top_englishbreakfast/ip_autogen/pinmux/doc/registers.md
+@@ -663,4 +663,4 @@
+-|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                         |
+-|:------:|:------:|:-------:|:-------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:6  |        |         |        | Reserved                                                                                                                                                                                            |
+-|  5:0   |   rw   |   0x0   | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Selecting a pad that is not legal for this peripheral input ties it constantly to zero. |
++|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                                                    |
++|:------:|:------:|:-------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
++|  31:6  |        |         |        | Reserved                                                                                                                                                                                                                       |
++|  5:0   |   rw   |   0x0   | IN     | 0: tie constantly to zero, 1: tie constantly to 1, >=2: MIO pads (i.e., add 2 to the native MIO pad index). Writes of a pad that is not legal for this peripheral input are ignored and the register keeps its previous value. |
+@@ -802,4 +802,10 @@
+-|  Bits  |  Type  |  Reset  | Name   | Description                                                                                                                                                                                                                    |
+-|:------:|:------:|:-------:|:-------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+-|  31:6  |        |         |        | Reserved                                                                                                                                                                                                                       |
+-|  5:0   |   rw   |   0x2   | OUT    | 0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z, >=3: peripheral outputs (i.e., add 3 to the native peripheral pad index). Selecting a peripheral output that is not legal for this pad puts the pad into high-Z. |
++|  Bits  |  Type  |  Reset  | Name                    |
++|:------:|:------:|:-------:|:------------------------|
++|  31:6  |        |         | Reserved                |
++|  5:0   |   rw   |   0x2   | [OUT](#mio_outsel--out) |
++
++### MIO_OUTSEL . OUT
++0: tie constantly to zero, 1: tie constantly to 1, 2: high-Z,
++>=3: peripheral outputs (i.e., add 3 to the native peripheral pad index).
++Writes of a peripheral output that is not legal for this pad are ignored
++and the register keeps its previous value.

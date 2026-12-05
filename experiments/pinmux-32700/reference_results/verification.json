@@ -1,0 +1,104 @@
+{
+  "baseline": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 7378,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "2cd12a29db9ca2a1f3281cb17b4687ca27febce6a6255f1e153ebfddbd650e72",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ]
+  },
+  "optimized": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 7378,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "e3d3f6f1e20ae964da15bdb09cd23a0d3b3cdfb0c55bcdb196574533a2216311",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ],
+    "direct_SVA": {
+      "status": "PASS",
+      "instances": 836,
+      "positive_log_sha256": "3305b2f7a8ad29112216efcd9b6ee1209eb4a841ffd24f1af4c606e202043e93",
+      "expected_failure_log_sha256": "130e7b2593bd13300d90abecd81bb5ad1d89314c79f9ee3fcf310f0a1739a61f"
+    }
+  },
+  "A": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 36562,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "b7abbd0c6e1845c19b07899f802b665fabff0aa183d08899decea92f0b767a94",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ],
+    "direct_SVA": {
+      "status": "PASS",
+      "instances": 836,
+      "positive_log_sha256": "3dae7fe492a8e38e0d4d026d96c29b2dc49e6cc62547ac5baa3a6f717056fdf6",
+      "expected_failure_log_sha256": "28ada9f180658c58695a691af5d552c8149417e12729f00ed7a416beaba3e4c6"
+    }
+  },
+  "A2": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 36562,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "c82540ba60bbd574595a2365858425f20c69365410a3c3258696e17e41c944e2",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ],
+    "direct_SVA": {
+      "status": "PASS",
+      "instances": 836,
+      "positive_log_sha256": "14aac77e2c7bce7970b1a90ebfc028661e58b40f50af886ee2d003ddf2777814",
+      "expected_failure_log_sha256": "94ffcd3cc98f305808f7113088c5da986033674b1af126986b984ac9f0f48e70"
+    }
+  },
+  "B": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 36562,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "d84281aba285641dee2d980d7e27394b46da5074003dbbdb71c9c8691e22022f",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ],
+    "direct_SVA": {
+      "status": "PASS",
+      "instances": 836,
+      "positive_log_sha256": "e787e1d9f95b0e0df1941151a407f97523562046dcb9220ab5dd2d97938ca14c",
+      "expected_failure_log_sha256": "c25f043ac165cddf334674a34c85a9a5ac2cd1b7a7206afe7ef51f51face6162"
+    }
+  },
+  "C": {
+    "status": "PASS",
+    "advanced_run_counted_checks": 36562,
+    "historical_or_inherited_checks": 29184,
+    "count_note": "Variant extended totals already include inherited checks; do not add twice. Original/prototype had separate historical and advanced runs.",
+    "source_log_sha256": "daa9c9aa5064982a7538b0089b8f1ead6fc6b3d85778f4f1ff82f8f14e8f9e41",
+    "seeds": [
+      206592,
+      206593,
+      206594
+    ],
+    "direct_SVA": {
+      "status": "PASS",
+      "instances": 836,
+      "positive_log_sha256": "9ae86c27854c2dc4844991ed5a4bec1fa665ac4d2b6d45b9c06695415cc5312b",
+      "expected_failure_log_sha256": "d230b9d57457590b282b15c1e75ee2cdbc3ff2c7c1ca54a3e3c8be089b3aa0ab"
+    }
+  }
+}

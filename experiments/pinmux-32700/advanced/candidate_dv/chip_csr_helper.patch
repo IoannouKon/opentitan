@@ -1,0 +1,38 @@
+--- a/hw/top_earlgrey/dv/env/seq_lib/chip_padctrl_attributes_vseq.sv
++++ b/hw/top_earlgrey/dv/env/seq_lib/chip_padctrl_attributes_vseq.sv
+@@ -759,0 +760,35 @@
++
++  // Candidate compact-selector CSR regression. Invoke after reset while REGWEN is open.
++  // The caller must restore reset afterwards: the final checks close each REGWEN.
++  task pinmux_compact_sel_csr_checks();
++    for (int kind = 0; kind < 2; kind++) begin
++      int count = kind == 0 ? pinmux_reg_pkg::NMioPeriphIn : pinmux_reg_pkg::NMioPads;
++      int width = kind == 0 ? pinmux_pkg::MioInselWidth : pinmux_pkg::MioOutselWidth;
++      string prefix = kind == 0 ? "mio_periph_insel" : "mio_outsel";
++      for (int k = 0; k < count; k++) begin
++        uvm_reg csr = get_pinmux_csr(prefix, k);
++        uvm_reg regwen = get_pinmux_csr({prefix, "_regwen"}, k);
++        uvm_reg_data_t expected = csr.get_reset();
++        logic [pinmux_pkg::SelMaskWidth-1:0] legal = kind == 0 ?
++            pinmux_pkg::SelMaskWidth'(pinmux_pkg::MioPeriphInselLegal[k]) :
++            pinmux_pkg::SelMaskWidth'(pinmux_pkg::MioOutselLegal[k]);
++        csr_rd_check(.ptr(csr), .check_val(expected));
++        repeat (2) begin
++          for (int value = 0; value < (1 << width); value++) begin
++            // Automatic write prediction assumes all writes take effect. Correct it
++            // explicitly for the documented illegal-write retention behavior.
++            csr_wr(.ptr(csr), .value(value), .blocking(1), .predict(0));
++            if (legal[value]) expected = value;
++            `DV_CHECK(csr.predict(expected, -1, UVM_PREDICT_DIRECT))
++            csr_rd_check(.ptr(csr), .check_val(expected));
++          end
++        end
++        csr_wr(.ptr(regwen), .value(0), .blocking(1));
++        csr_wr(.ptr(regwen), .value(1), .blocking(1));
++        csr_rd_check(.ptr(regwen), .check_val(0));
++        csr_wr(.ptr(csr), .value(0), .blocking(1), .predict(0));
++        `DV_CHECK(csr.predict(expected, -1, UVM_PREDICT_DIRECT))
++        csr_rd_check(.ptr(csr), .check_val(expected));
++      end
++    end
++  endtask

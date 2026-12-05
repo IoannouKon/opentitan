@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "scope": "Native local clean-workspace bootstrap, 1063/400 analytical storage, six component proof replays and negative-control/reachability checks. No external-machine full replay.",
+  "component_replays": 6,
+  "negative_control": "PASS (expected proof failure detected)",
+  "reachable_cover": "PASS"
+}

@@ -1,0 +1,3062 @@
+[
+  {
+    "case": "single_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "single_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "three_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "three_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "five_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "five_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.051,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_1_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_1_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_2_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_2_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_3_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_3_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_4_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_4_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_5_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_5_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_6_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.024,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_6_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_7_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.066,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_7_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_8_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_8_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_9_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_9_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_10_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.056,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_10_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_11_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_11_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_12_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_12_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_13_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_13_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_14_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_14_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_15_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_15_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_16_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_16_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_17_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_17_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_18_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.055,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_18_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_19_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.057,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_19_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_20_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_20_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_21_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_21_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_22_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_22_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_23_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_23_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.055,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_24_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_24_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.058,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_25_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_25_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_26_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_26_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_27_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_27_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_28_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_28_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_29_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_29_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_30_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_30_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_31_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_31_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_32_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_32_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_33_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_33_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_34_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_34_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_35_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_35_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_36_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_36_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_37_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_37_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_38_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.054,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_38_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_39_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_39_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_40_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_40_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_41_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_41_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_42_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_42_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_43_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_43_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_44_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_44_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_45_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_45_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_46_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_46_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.048,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_47_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_47_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_48_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.048,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_48_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_49_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_49_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.02,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_50_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_50_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_51_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_51_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_52_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.024,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_52_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_53_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_53_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_54_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_54_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_55_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.066,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_55_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_56_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_56_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_57_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_57_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_58_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_58_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_59_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_59_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_60_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_60_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_61_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_61_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_62_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_62_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_63_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_63_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_64_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_64_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_65_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_65_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_66_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_66_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_67_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.061,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_67_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_68_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_68_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_69_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_69_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_70_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_70_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_71_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_71_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_72_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_72_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.056,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_73_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_73_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_74_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_74_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_75_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_75_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_76_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_76_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_77_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.052,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_77_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_78_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.06,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_78_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_79_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_79_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.052,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_80_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_80_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_81_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_81_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_82_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_82_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.055,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_83_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_83_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_84_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_84_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_85_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_85_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_86_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_86_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_87_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_87_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_88_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.057,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_88_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_89_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_89_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_90_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_90_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_91_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_91_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_92_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.025,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_92_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_93_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_93_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_94_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_94_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_95_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_95_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_96_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_96_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_97_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_97_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_98_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.064,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_98_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.048,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_99_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_99_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_100_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_100_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_101_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_101_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_102_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_102_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_103_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_103_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_104_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_104_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.056,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "insel_105_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "insel_105_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_1_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_1_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_2_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_2_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_3_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.055,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_3_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_4_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_4_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_5_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_5_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_6_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_6_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_7_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_7_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.076,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_8_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_8_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.061,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_9_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_9_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_10_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_10_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_11_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_11_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_12_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_12_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_13_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_13_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_14_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_14_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_15_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.059,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_15_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_16_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_16_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_17_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_17_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_18_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_18_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_19_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_19_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.048,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_20_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_20_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_21_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_21_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_22_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_22_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_23_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_23_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_24_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_24_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.027,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_25_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_25_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_26_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_26_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 2.055,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_27_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.068,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_27_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_28_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_28_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_29_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_29_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.045,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_30_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_30_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_31_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_31_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.051,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_32_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_32_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_33_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_33_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_34_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_34_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_35_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.024,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_35_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.022,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_36_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_36_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.043,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_37_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_37_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.024,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_38_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.052,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_38_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.033,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_39_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_39_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_40_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_40_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.035,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_41_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_41_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_42_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.038,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_42_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.054,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_43_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.037,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_43_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_44_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_44_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.029,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_45_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_45_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.05,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_46_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.047,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_46_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_47_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.065,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_47_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_48_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.032,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_48_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_49_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.057,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_49_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.03,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_50_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_50_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_51_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_51_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.039,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_52_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_52_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_53_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.046,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_53_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.052,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_54_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_54_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.049,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_55_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_55_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_56_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.031,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_56_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.044,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_57_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_57_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.028,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_58_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.053,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_58_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_59_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.042,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_59_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "outsel_60_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.041,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "outsel_60_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.04,
+    "assumptions": "reset at initial step; effective writes legal"
+  }
+]

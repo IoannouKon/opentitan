@@ -1,0 +1,32 @@
+[
+  {
+    "design": "baseline",
+    "flow": "independent Nangate45 Yosys area-driven; no timing constraints",
+    "cell_area_um2": 29147.748,
+    "sequential_area_um2": 15858.92,
+    "combinational_area_um2": 13288.828,
+    "total_flip_flops": 2981,
+    "selector_flip_flops": 1063,
+    "standard_cells": 13497,
+    "mux_cells": 2188,
+    "nand2_area_um2": 0.798,
+    "gate_equivalents": 36526.0,
+    "critical_path_delay": "NOT RUN",
+    "logic_depth": "NOT RUN"
+  },
+  {
+    "design": "optimized",
+    "flow": "independent Nangate45 Yosys area-driven; no timing constraints",
+    "cell_area_um2": 24673.362,
+    "sequential_area_um2": 12331.76,
+    "combinational_area_um2": 12341.602,
+    "total_flip_flops": 2318,
+    "selector_flip_flops": 400,
+    "standard_cells": 12595,
+    "mux_cells": 1539,
+    "nand2_area_um2": 0.798,
+    "gate_equivalents": 30919.0,
+    "critical_path_delay": "NOT RUN",
+    "logic_depth": "NOT RUN"
+  }
+]

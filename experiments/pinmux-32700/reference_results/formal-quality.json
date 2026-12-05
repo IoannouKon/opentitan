@@ -1,0 +1,26 @@
+{
+  "compositional": {
+    "status": "PASS",
+    "proof": "Exhaustive combinational SAT: parallel lookup equivalence and direct compact routing including every unused index, all 167 actual masks, arbitrary data. Composes with extracted-state temporal proofs; not full-block equivalence."
+  },
+  "compositional-A2": {
+    "status": "PASS",
+    "proof": "Exhaustive combinational SAT: parallel lookup equivalence and direct compact routing including every unused index, all configured masks in this harness, arbitrary data. Composes with extracted-state temporal proofs; not full-block equivalence."
+  },
+  "compositional-cross-top": {
+    "status": "PASS",
+    "proof": "Exhaustive combinational SAT: parallel lookup equivalence and direct compact routing including every unused index, all configured masks in this harness, arbitrary data. Composes with extracted-state temporal proofs; not full-block equivalence."
+  },
+  "bad-decode": {
+    "frontend_version": 2,
+    "status": "PASS",
+    "purpose": "Expected failing assertion",
+    "tool_exit": 1
+  },
+  "cover-reachable": {
+    "frontend_version": 3,
+    "status": "PASS",
+    "purpose": "Reachable legal write changing reset value 15 to 0 followed by locking",
+    "tool_exit": 0
+  }
+}

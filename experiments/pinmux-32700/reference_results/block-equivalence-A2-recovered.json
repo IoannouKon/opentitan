@@ -1,0 +1,6 @@
+{
+  "status": "INCONCLUSIVE",
+  "exit": 1,
+  "scope": "Prototype versus A2 full flattened generic Pinmux netlists, identical RTL state representation; not original/prototype equivalence, physical security equivalence or CDC verification. Unproven cells/tool limits count INCONCLUSIVE.",
+  "seconds": 15.137
+}

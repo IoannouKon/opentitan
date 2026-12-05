@@ -1,0 +1,32 @@
+{
+  "earlgrey": {
+    "RTL_and_HJSON_match": true,
+    "docs_match_after_CMDGEN": false,
+    "docs_needing_refresh": [
+      "registers.md"
+    ],
+    "method": "ipgen render followed by each documented CMDGEN regtool command in original repository; only separate generated copies updated",
+    "compared_RTL_HJSON_files": 19,
+    "RTL_and_HJSON_differences": []
+  },
+  "darjeeling": {
+    "RTL_and_HJSON_match": true,
+    "docs_match_after_CMDGEN": false,
+    "docs_needing_refresh": [
+      "registers.md"
+    ],
+    "method": "ipgen render followed by each documented CMDGEN regtool command in original repository; only separate generated copies updated",
+    "compared_RTL_HJSON_files": 19,
+    "RTL_and_HJSON_differences": []
+  },
+  "englishbreakfast": {
+    "RTL_and_HJSON_match": true,
+    "docs_match_after_CMDGEN": false,
+    "docs_needing_refresh": [
+      "registers.md"
+    ],
+    "method": "ipgen render followed by each documented CMDGEN regtool command in original repository; only separate generated copies updated",
+    "compared_RTL_HJSON_files": 19,
+    "RTL_and_HJSON_differences": []
+  }
+}

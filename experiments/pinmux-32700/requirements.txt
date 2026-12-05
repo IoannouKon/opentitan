@@ -1,0 +1,5 @@
+fusesoc==2.4.5
+edalize==0.6.3
+PyYAML==6.0.3
+Mako==1.3.10
+hjson==3.1.0

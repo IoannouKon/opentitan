@@ -1,0 +1,614 @@
+{
+  "baseline": {
+    "nominal_max_cap_overloads": 53,
+    "worst_nominal_cap_ratio": 19.221343438600357,
+    "critical_arc_cell": "_13123_",
+    "critical_arc_type": "INV_X1",
+    "critical_net_fanout_pins": 271,
+    "critical_net_nominal_load_fF": 424.3443309999987,
+    "critical_driver_max_cap_fF": 60.73,
+    "critical_load_ratio": 6.9873922443602625,
+    "reported_max_transition_violating_pins": 12711,
+    "max_reported_transition_ns": 4.02201,
+    "worst_overloads": [
+      {
+        "cell": "$abc$273018$auto$blifparse.cc:396:parse_blif$276439",
+        "type": "AND4_X1",
+        "pin": "ZN",
+        "load_fF": 1158.5126560000083,
+        "limit_fF": 60.2722,
+        "ratio": 19.221343438600357
+      },
+      {
+        "cell": "$abc$273018$auto$blifparse.cc:396:parse_blif$275162",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 478.90213800000134,
+        "limit_fF": 59.3567,
+        "ratio": 8.068206925250248
+      },
+      {
+        "cell": "$abc$273018$auto$blifparse.cc:396:parse_blif$275265",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 82.59450100000005,
+        "limit_fF": 10.4713,
+        "ratio": 7.887702673020547
+      },
+      {
+        "cell": "$abc$273018$auto$blifparse.cc:396:parse_blif$275270",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 445.57984099999743,
+        "limit_fF": 59.3567,
+        "ratio": 7.506816265055123
+      },
+      {
+        "cell": "$abc$273018$auto$blifparse.cc:396:parse_blif$273087",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 424.3443309999987,
+        "limit_fF": 60.73,
+        "ratio": 6.9873922443602625
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "optimized": {
+    "nominal_max_cap_overloads": 58,
+    "worst_nominal_cap_ratio": 99.9186585237757,
+    "critical_arc_cell": "_15267_",
+    "critical_arc_type": "NOR4_X1",
+    "critical_net_fanout_pins": 685,
+    "critical_net_nominal_load_fF": 1046.2782490000125,
+    "critical_driver_max_cap_fF": 10.4713,
+    "critical_load_ratio": 99.9186585237757,
+    "reported_max_transition_violating_pins": 10892,
+    "max_reported_transition_ns": 15.68751,
+    "worst_overloads": [
+      {
+        "cell": "$abc$409618$auto$blifparse.cc:396:parse_blif$412733",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 1046.2782490000125,
+        "limit_fF": 10.4713,
+        "ratio": 99.9186585237757
+      },
+      {
+        "cell": "$abc$409618$auto$blifparse.cc:396:parse_blif$411399",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 478.7450260000019,
+        "limit_fF": 59.3567,
+        "ratio": 8.06556001260181
+      },
+      {
+        "cell": "$abc$409618$auto$blifparse.cc:396:parse_blif$411407",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 381.3916670000011,
+        "limit_fF": 59.3567,
+        "ratio": 6.425418983872101
+      },
+      {
+        "cell": "$abc$409618$auto$blifparse.cc:396:parse_blif$412006",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 380.8305139999983,
+        "limit_fF": 59.3567,
+        "ratio": 6.415965072182219
+      },
+      {
+        "cell": "$abc$409618$auto$blifparse.cc:396:parse_blif$409676",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 365.25833199999903,
+        "limit_fF": 60.73,
+        "ratio": 6.01446290136669
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "A": {
+    "nominal_max_cap_overloads": 61,
+    "worst_nominal_cap_ratio": 13.940980904695733,
+    "critical_arc_cell": "_12083_",
+    "critical_arc_type": "INV_X1",
+    "critical_net_fanout_pins": 256,
+    "critical_net_nominal_load_fF": 390.6236969999988,
+    "critical_driver_max_cap_fF": 60.73,
+    "critical_load_ratio": 6.432137279762865,
+    "reported_max_transition_violating_pins": 10896,
+    "max_reported_transition_ns": 2.64224,
+    "worst_overloads": [
+      {
+        "cell": "$abc$403526$auto$blifparse.cc:396:parse_blif$405270",
+        "type": "NOR2_X1",
+        "pin": "ZN",
+        "load_fF": 372.2646189999997,
+        "limit_fF": 26.7029,
+        "ratio": 13.940980904695733
+      },
+      {
+        "cell": "$abc$403526$auto$blifparse.cc:396:parse_blif$405268",
+        "type": "AND4_X1",
+        "pin": "ZN",
+        "load_fF": 719.5453220000037,
+        "limit_fF": 60.2722,
+        "ratio": 11.938262117526882
+      },
+      {
+        "cell": "$abc$403526$auto$blifparse.cc:396:parse_blif$404458",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 486.3751239999976,
+        "limit_fF": 59.3567,
+        "ratio": 8.194106545680565
+      },
+      {
+        "cell": "$abc$403526$auto$blifparse.cc:396:parse_blif$404561",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 474.6824169999977,
+        "limit_fF": 59.3567,
+        "ratio": 7.997116029024487
+      },
+      {
+        "cell": "$abc$403526$auto$blifparse.cc:396:parse_blif$403528",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 390.6236969999988,
+        "limit_fF": 60.73,
+        "ratio": 6.432137279762865
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "B": {
+    "nominal_max_cap_overloads": 67,
+    "worst_nominal_cap_ratio": 70.28854296983225,
+    "critical_arc_cell": "_14258_",
+    "critical_arc_type": "NOR4_X1",
+    "critical_net_fanout_pins": 448,
+    "critical_net_nominal_load_fF": 736.0124200000043,
+    "critical_driver_max_cap_fF": 10.4713,
+    "critical_load_ratio": 70.28854296983225,
+    "reported_max_transition_violating_pins": 10721,
+    "max_reported_transition_ns": 10.73736,
+    "worst_overloads": [
+      {
+        "cell": "$abc$302160$auto$blifparse.cc:396:parse_blif$304085",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 736.0124200000043,
+        "limit_fF": 10.4713,
+        "ratio": 70.28854296983225
+      },
+      {
+        "cell": "$abc$302160$auto$blifparse.cc:396:parse_blif$304087",
+        "type": "NOR2_X1",
+        "pin": "ZN",
+        "load_fF": 343.92746699999964,
+        "limit_fF": 26.7029,
+        "ratio": 12.879779611952246
+      },
+      {
+        "cell": "$abc$302160$auto$blifparse.cc:396:parse_blif$302696",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 486.84596300000163,
+        "limit_fF": 59.3567,
+        "ratio": 8.202038910518976
+      },
+      {
+        "cell": "$abc$302160$auto$blifparse.cc:396:parse_blif$303298",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 454.4767619999975,
+        "limit_fF": 59.3567,
+        "ratio": 7.656705342446557
+      },
+      {
+        "cell": "$abc$302160$auto$blifparse.cc:396:parse_blif$302161",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 427.87212099999863,
+        "limit_fF": 60.73,
+        "ratio": 7.045481985838937
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "C": {
+    "nominal_max_cap_overloads": 66,
+    "worst_nominal_cap_ratio": 76.7576348376454,
+    "critical_arc_cell": "_14029_",
+    "critical_arc_type": "AOI221_X1",
+    "critical_net_fanout_pins": 676,
+    "critical_net_nominal_load_fF": 1059.9615310000129,
+    "critical_driver_max_cap_fF": 13.8092,
+    "critical_load_ratio": 76.7576348376454,
+    "reported_max_transition_violating_pins": 11261,
+    "max_reported_transition_ns": 11.79781,
+    "worst_overloads": [
+      {
+        "cell": "$abc$295705$auto$blifparse.cc:396:parse_blif$297658",
+        "type": "AOI221_X1",
+        "pin": "ZN",
+        "load_fF": 1059.9615310000129,
+        "limit_fF": 13.8092,
+        "ratio": 76.7576348376454
+      },
+      {
+        "cell": "$abc$295705$auto$blifparse.cc:396:parse_blif$296265",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 564.7247430000017,
+        "limit_fF": 59.3567,
+        "ratio": 9.514085907740856
+      },
+      {
+        "cell": "$abc$295705$auto$blifparse.cc:396:parse_blif$296858",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 481.7544779999978,
+        "limit_fF": 59.3567,
+        "ratio": 8.116261146593356
+      },
+      {
+        "cell": "$abc$295705$auto$blifparse.cc:396:parse_blif$296367",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 74.50732400000003,
+        "limit_fF": 10.4713,
+        "ratio": 7.115384336233326
+      },
+      {
+        "cell": "$abc$295705$auto$blifparse.cc:396:parse_blif$295707",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 385.22123899999895,
+        "limit_fF": 60.73,
+        "ratio": 6.34317864317469
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "baseline_buffered": {
+    "nominal_max_cap_overloads": 2,
+    "worst_nominal_cap_ratio": 1.1967983917947151,
+    "critical_arc_cell": "_14422_",
+    "critical_arc_type": "NOR3_X1",
+    "critical_net_fanout_pins": 9,
+    "critical_net_nominal_load_fF": 15.006131999999997,
+    "critical_driver_max_cap_fF": 16.0217,
+    "critical_load_ratio": 0.9366129686612531,
+    "reported_max_transition_violating_pins": 0,
+    "max_reported_transition_ns": 0,
+    "worst_overloads": [
+      {
+        "cell": "$abc$8465$auto$blifparse.cc:396:parse_blif$18378",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 12.532035,
+        "limit_fF": 10.4713,
+        "ratio": 1.1967983917947151
+      },
+      {
+        "cell": "$abc$8465$auto$blifparse.cc:396:parse_blif$11457",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.325149999999997,
+        "limit_fF": 16.0217,
+        "ratio": 1.0189399377094814
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "optimized_buffered": {
+    "nominal_max_cap_overloads": 9,
+    "worst_nominal_cap_ratio": 1.0699395490531263,
+    "critical_arc_cell": "_22370_",
+    "critical_arc_type": "NOR3_X1",
+    "critical_net_fanout_pins": 8,
+    "critical_net_nominal_load_fF": 13.368894999999998,
+    "critical_driver_max_cap_fF": 16.0217,
+    "critical_load_ratio": 0.8344242496114644,
+    "reported_max_transition_violating_pins": 0,
+    "max_reported_transition_ns": 0,
+    "worst_overloads": [
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$9156",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 11.203658,
+        "limit_fF": 10.4713,
+        "ratio": 1.0699395490531263
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$8624",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.864838,
+        "limit_fF": 16.0217,
+        "ratio": 1.0526247526791788
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$8640",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.727427,
+        "limit_fF": 16.0217,
+        "ratio": 1.0440481971326387
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$8626",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.680513999999995,
+        "limit_fF": 16.0217,
+        "ratio": 1.0411201058564319
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$16505",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 10.876408000000001,
+        "limit_fF": 10.4713,
+        "ratio": 1.038687460009741
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "A_buffered": {
+    "nominal_max_cap_overloads": 4,
+    "worst_nominal_cap_ratio": 1.0395331331881137,
+    "critical_arc_cell": "_20850_",
+    "critical_arc_type": "OR4_X1",
+    "critical_net_fanout_pins": 1,
+    "critical_net_nominal_load_fF": 1.67413,
+    "critical_driver_max_cap_fF": 60.5774,
+    "critical_load_ratio": 0.02763621416567895,
+    "reported_max_transition_violating_pins": 0,
+    "max_reported_transition_ns": 0,
+    "worst_overloads": [
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7566",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.655088,
+        "limit_fF": 16.0217,
+        "ratio": 1.0395331331881137
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$16414",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 10.876408000000001,
+        "limit_fF": 10.4713,
+        "ratio": 1.038687460009741
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7567",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.577904999999998,
+        "limit_fF": 16.0217,
+        "ratio": 1.0347157292921474
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$8028",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.10907,
+        "limit_fF": 16.0217,
+        "ratio": 1.00545322905809
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "B_buffered": {
+    "nominal_max_cap_overloads": 4,
+    "worst_nominal_cap_ratio": 1.480262431598751,
+    "critical_arc_cell": "_21588_",
+    "critical_arc_type": "NOR3_X1",
+    "critical_net_fanout_pins": 9,
+    "critical_net_nominal_load_fF": 14.932643999999998,
+    "critical_driver_max_cap_fF": 16.0217,
+    "critical_load_ratio": 0.932026189480517,
+    "reported_max_transition_violating_pins": 21,
+    "max_reported_transition_ns": 0.21772,
+    "worst_overloads": [
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$6892",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 15.500272,
+        "limit_fF": 10.4713,
+        "ratio": 1.480262431598751
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$15924",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 15.091676999999997,
+        "limit_fF": 10.4713,
+        "ratio": 1.4412419661360096
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$6873",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 12.463112,
+        "limit_fF": 10.4713,
+        "ratio": 1.1902163055208046
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$16758",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 12.451252,
+        "limit_fF": 10.4713,
+        "ratio": 1.1890836858842742
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "C_buffered": {
+    "nominal_max_cap_overloads": 7,
+    "worst_nominal_cap_ratio": 1.3629016454499439,
+    "critical_arc_cell": "_21024_",
+    "critical_arc_type": "NOR3_X1",
+    "critical_net_fanout_pins": 8,
+    "critical_net_nominal_load_fF": 13.377026999999998,
+    "critical_driver_max_cap_fF": 16.0217,
+    "critical_load_ratio": 0.8349318112310179,
+    "reported_max_transition_violating_pins": 10,
+    "max_reported_transition_ns": 0.20473,
+    "worst_overloads": [
+      {
+        "cell": "$abc$6766$auto$blifparse.cc:396:parse_blif$12682",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 14.271351999999997,
+        "limit_fF": 10.4713,
+        "ratio": 1.3629016454499439
+      },
+      {
+        "cell": "$abc$6766$auto$blifparse.cc:396:parse_blif$6808",
+        "type": "NOR4_X1",
+        "pin": "ZN",
+        "load_fF": 12.393485000000002,
+        "limit_fF": 10.4713,
+        "ratio": 1.1835669878620614
+      },
+      {
+        "cell": "$abc$6766$auto$blifparse.cc:396:parse_blif$7231",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.828256999999997,
+        "limit_fF": 16.0217,
+        "ratio": 1.0503415367907274
+      },
+      {
+        "cell": "$abc$6766$auto$blifparse.cc:396:parse_blif$7227",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.621691,
+        "limit_fF": 16.0217,
+        "ratio": 1.03744864777146
+      },
+      {
+        "cell": "$abc$6766$auto$blifparse.cc:396:parse_blif$7238",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.541501999999998,
+        "limit_fF": 16.0217,
+        "ratio": 1.0324436233358507
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "A2": {
+    "nominal_max_cap_overloads": 55,
+    "worst_nominal_cap_ratio": 72.44852372050119,
+    "critical_arc_cell": "_13712_",
+    "critical_arc_type": "AOI211_X1",
+    "critical_net_fanout_pins": 686,
+    "critical_net_nominal_load_fF": 1050.2065550000132,
+    "critical_driver_max_cap_fF": 14.4959,
+    "critical_load_ratio": 72.44852372050119,
+    "reported_max_transition_violating_pins": 11074,
+    "max_reported_transition_ns": 11.72891,
+    "worst_overloads": [
+      {
+        "cell": "$abc$412006$auto$blifparse.cc:396:parse_blif$413729",
+        "type": "AOI211_X1",
+        "pin": "ZN",
+        "load_fF": 1050.2065550000132,
+        "limit_fF": 14.4959,
+        "ratio": 72.44852372050119
+      },
+      {
+        "cell": "$abc$412006$auto$blifparse.cc:396:parse_blif$412461",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 505.41414800000183,
+        "limit_fF": 59.3567,
+        "ratio": 8.514862652404899
+      },
+      {
+        "cell": "$abc$412006$auto$blifparse.cc:396:parse_blif$412795",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 467.1358669999973,
+        "limit_fF": 59.3567,
+        "ratio": 7.8699770539803815
+      },
+      {
+        "cell": "$abc$412006$auto$blifparse.cc:396:parse_blif$412007",
+        "type": "INV_X1",
+        "pin": "ZN",
+        "load_fF": 417.2060619999986,
+        "limit_fF": 60.73,
+        "ratio": 6.869851177342312
+      },
+      {
+        "cell": "$abc$412006$auto$blifparse.cc:396:parse_blif$412467",
+        "type": "NAND2_X1",
+        "pin": "ZN",
+        "load_fF": 377.00189700000107,
+        "limit_fF": 59.3567,
+        "ratio": 6.351463221506605
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  },
+  "A2_buffered": {
+    "nominal_max_cap_overloads": 4,
+    "worst_nominal_cap_ratio": 1.0453365123551182,
+    "critical_arc_cell": "_20641_",
+    "critical_arc_type": "NOR3_X1",
+    "critical_net_fanout_pins": 8,
+    "critical_net_nominal_load_fF": 13.205682999999997,
+    "critical_driver_max_cap_fF": 16.0217,
+    "critical_load_ratio": 0.8242373156406622,
+    "reported_max_transition_violating_pins": 0,
+    "max_reported_transition_ns": 0,
+    "worst_overloads": [
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7456",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.748067999999996,
+        "limit_fF": 16.0217,
+        "ratio": 1.0453365123551182
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7466",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.642357999999998,
+        "limit_fF": 16.0217,
+        "ratio": 1.0387385857930183
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7451",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.542112999999997,
+        "limit_fF": 16.0217,
+        "ratio": 1.0324817591142013
+      },
+      {
+        "cell": "$abc$6816$auto$blifparse.cc:396:parse_blif$7453",
+        "type": "NOR3_X1",
+        "pin": "ZN",
+        "load_fF": 16.49805,
+        "limit_fF": 16.0217,
+        "ratio": 1.0297315515831653
+      }
+    ],
+    "method": "Analytical sum of Liberty nominal sink-pin capacitances plus declared 5fF output loads; zero wire cap. Electrical-limit proxy, not extracted or transition-dependent load signoff. Slew rows come from OpenSTA max_transition report."
+  }
+}

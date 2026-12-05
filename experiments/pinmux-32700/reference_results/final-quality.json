@@ -1,0 +1,10 @@
+{
+  "licence_header_check": "PASS (recognized source types; documentation/data types are not checked by this tool)",
+  "pinned_Verible_new_DV": "PASS",
+  "pinned_Verible_DV_format": "PASS",
+  "Black_25_1_0": "PASS",
+  "Python_syntax": "PASS",
+  "full_official_Python_lint": "NOT RUN",
+  "full_chip_lint": "NOT RUN",
+  "whole_copied_chip_class_lint": "FAIL pre-existing line 289; added lines clean; only small candidate patch published"
+}

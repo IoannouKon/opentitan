@@ -1,0 +1,30 @@
+[
+  {
+    "name": "darjeeling_insel_0",
+    "mask": 16383,
+    "width": 4,
+    "reset": 0,
+    "maskwidth": 16
+  },
+  {
+    "name": "darjeeling_outsel_0",
+    "mask": 255,
+    "width": 3,
+    "reset": 2,
+    "maskwidth": 16
+  },
+  {
+    "name": "englishbreakfast_insel_0",
+    "mask": 562949953421311,
+    "width": 6,
+    "reset": 0,
+    "maskwidth": 64
+  },
+  {
+    "name": "englishbreakfast_outsel_0",
+    "mask": 274877906943,
+    "width": 6,
+    "reset": 2,
+    "maskwidth": 64
+  }
+]

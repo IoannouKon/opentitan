@@ -1,0 +1,9 @@
+{
+  "status": "PASS in stated unit scope",
+  "decoder_cases": 14496,
+  "encoder_samples": 6492,
+  "A_helper_differences": 0,
+  "A2_helper_differences": 0,
+  "B_direct_route_unknown_index_differences": 12564,
+  "scope": "Actual helper functions and matching int-cast direct-routing expression; no full four-state hierarchy equivalence. Prior exploratory expression count is superseded."
+}

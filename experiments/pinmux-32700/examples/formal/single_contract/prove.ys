@@ -1,0 +1,10 @@
+# Copyright lowRISC contributors (OpenTitan project).
+# Licensed under the Apache License, Version 2.0, see LICENSE for details.
+# SPDX-License-Identifier: Apache-2.0
+
+read_verilog -formal -sv harness.v
+prep -top formal_top -flatten
+async2sync
+dffunmap
+opt_clean
+sat -verify -prove-asserts -set-assumes -tempinduct -seq 2 -maxsteps 8 -timeout 20 -show-ports -dump_vcd counterexample.vcd

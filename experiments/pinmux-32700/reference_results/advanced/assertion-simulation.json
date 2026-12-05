@@ -1,0 +1,42 @@
+{
+  "optimized": {
+    "status": "PASS",
+    "positive_exit": 0,
+    "negative_control_detected": true,
+    "negative_exit": 1,
+    "assertion_instances": 836,
+    "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim."
+  },
+  "A2": {
+    "status": "PASS",
+    "positive_exit": 0,
+    "negative_control_detected": true,
+    "negative_exit": 1,
+    "assertion_instances": 836,
+    "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim."
+  },
+  "A": {
+    "status": "PASS",
+    "positive_exit": 0,
+    "negative_control_detected": true,
+    "negative_exit": 1,
+    "assertion_instances": 836,
+    "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim."
+  },
+  "B": {
+    "status": "PASS",
+    "positive_exit": 0,
+    "negative_control_detected": true,
+    "negative_exit": 1,
+    "assertion_instances": 836,
+    "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim."
+  },
+  "C": {
+    "status": "PASS",
+    "positive_exit": 0,
+    "negative_control_detected": true,
+    "negative_exit": 1,
+    "assertion_instances": 836,
+    "scope": "Direct SVA index validity, effective legality, legal-write effect, illegal/no-write hold in complete RTL hierarchy. Pinned OpenTitan assertion macros still disabled by their VERILATOR guard. No full official FPV/UVM claim."
+  }
+}

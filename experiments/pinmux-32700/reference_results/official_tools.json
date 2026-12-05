@@ -1,0 +1,9 @@
+{
+  "commercial_simulators": {
+    "xrun": null,
+    "vcs": null
+  },
+  "official_UVM_status": "BLOCKED",
+  "official_FPV_execution": "NOT RUN",
+  "reason": "No Xcelium/VCS executable or license available; candidate framework collateral not installed/executed."
+}

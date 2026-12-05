@@ -1,0 +1,14 @@
+{
+  "B": {
+    "change": "formatter alignment whitespace only",
+    "before_sha256": "c049a8ac115d2daee62cecc909e81abf56c7f58c64eaa150bf66132e42549c6a",
+    "after_sha256": "4b5b2c60f2891fcc4fa0dbe430f30c3e4bbc3368837fb7cc7974d1bc3aa68ff1",
+    "whitespace_stripped_equal": true
+  },
+  "C": {
+    "change": "formatter alignment whitespace only",
+    "before_sha256": "c049a8ac115d2daee62cecc909e81abf56c7f58c64eaa150bf66132e42549c6a",
+    "after_sha256": "4b5b2c60f2891fcc4fa0dbe430f30c3e4bbc3368837fb7cc7974d1bc3aa68ff1",
+    "whitespace_stripped_equal": true
+  }
+}

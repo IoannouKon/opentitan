@@ -1,0 +1,278 @@
+{
+  "baseline": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 245216000,
+      "end_ps": 246236000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 246240000,
+      "end_ps": 247260000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 567,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 247264000,
+      "end_ps": 251356000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 336,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 251360000,
+      "end_ps": 252460000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  },
+  "optimized": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 245216000,
+      "end_ps": 246236000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 246240000,
+      "end_ps": 247260000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 292,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 247264000,
+      "end_ps": 251356000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 167,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 251360000,
+      "end_ps": 252460000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  },
+  "A": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1192624000,
+      "end_ps": 1193644000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1193648000,
+      "end_ps": 1194668000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 292,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 1194672000,
+      "end_ps": 1198764000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 167,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1198768000,
+      "end_ps": 1199868000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  },
+  "B": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1192624000,
+      "end_ps": 1193644000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1193648000,
+      "end_ps": 1194668000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 292,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 1194672000,
+      "end_ps": 1198764000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 167,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1198768000,
+      "end_ps": 1199868000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  },
+  "C": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1192624000,
+      "end_ps": 1193644000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1193648000,
+      "end_ps": 1194668000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 292,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 1194672000,
+      "end_ps": 1198764000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 167,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1198768000,
+      "end_ps": 1199868000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  },
+  "A2": {
+    "1": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1192624000,
+      "end_ps": 1193644000,
+      "input_trace_sha256": "20b93aac64493cdbfa044d880a9bc9e5faf8fdf5836673515730dd3cb4442509"
+    },
+    "2": {
+      "clock_rises": 128,
+      "storage_bit_toggles": 0,
+      "effective_bit_toggles": 0,
+      "pad_bit_toggles": 285,
+      "peripheral_bit_toggles": 289,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1193648000,
+      "end_ps": 1194668000,
+      "input_trace_sha256": "294067d3943962e4d811db46fb88e8ecf482948ec40f86f96b099db51ee7afdf"
+    },
+    "3": {
+      "clock_rises": 512,
+      "storage_bit_toggles": 292,
+      "effective_bit_toggles": 567,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 3856,
+      "start_ps": 1194672000,
+      "end_ps": 1198764000,
+      "input_trace_sha256": "1381650631f979e4fe75f3a14e8d1f9d3b147bf679cdcc9e661255e7db2b1439"
+    },
+    "4": {
+      "clock_rises": 138,
+      "storage_bit_toggles": 167,
+      "effective_bit_toggles": 336,
+      "pad_bit_toggles": 0,
+      "peripheral_bit_toggles": 0,
+      "tl_input_bit_toggles": 0,
+      "start_ps": 1198768000,
+      "end_ps": 1199868000,
+      "input_trace_sha256": "e05504502a7db956ec8782ec8632f170efe899cb68a80e75683a82c76a7d818f"
+    }
+  }
+}

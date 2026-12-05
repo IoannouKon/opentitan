@@ -1,0 +1,9 @@
+{
+  "introduced_diagnostics": [],
+  "preexisting_diagnostics": [
+    "289:101: Line length exceeds max: 100; is: 101 [Style: line-length] [line-length]"
+  ],
+  "new_files_exit": 0,
+  "introduced_lines_status": "PASS",
+  "whole_copied_class_status": "FAIL (pre-existing line-length at line 289)"
+}

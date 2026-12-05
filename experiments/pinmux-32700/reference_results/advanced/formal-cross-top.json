@@ -1,0 +1,74 @@
+[
+  {
+    "case": "darjeeling_insel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.052,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "darjeeling_insel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.026,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "darjeeling_outsel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.036,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "darjeeling_outsel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 1.034,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "englishbreakfast_insel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 5.051,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "englishbreakfast_insel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 5.057,
+    "assumptions": "reset at initial step; effective writes legal"
+  },
+  {
+    "case": "englishbreakfast_outsel_0_contract",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 4.045,
+    "assumptions": "reset at initial step; write/lock/value/data otherwise unconstrained"
+  },
+  {
+    "case": "englishbreakfast_outsel_0_legal_equivalence",
+    "status": "PASS",
+    "assertions_retained": true,
+    "kind": "unbounded temporal induction",
+    "exit": 0,
+    "seconds": 4.053,
+    "assumptions": "reset at initial step; effective writes legal"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "optimized": {
+    "normalized_input_output_state_blocks_identical": true,
+    "normalized_block_sha256": "e90631c46f452f1eb72d87d6d9afaaf5883e44f8e5e875f0ad2ee117cb672c89"
+  },
+  "A": {
+    "normalized_input_output_state_blocks_identical": true,
+    "normalized_block_sha256": "e90631c46f452f1eb72d87d6d9afaaf5883e44f8e5e875f0ad2ee117cb672c89"
+  },
+  "A2": {
+    "normalized_input_output_state_blocks_identical": true,
+    "normalized_block_sha256": "e90631c46f452f1eb72d87d6d9afaaf5883e44f8e5e875f0ad2ee117cb672c89"
+  },
+  "B": {
+    "normalized_input_output_state_blocks_identical": true,
+    "normalized_block_sha256": "e90631c46f452f1eb72d87d6d9afaaf5883e44f8e5e875f0ad2ee117cb672c89"
+  },
+  "C": {
+    "normalized_input_output_state_blocks_identical": true,
+    "normalized_block_sha256": "e90631c46f452f1eb72d87d6d9afaaf5883e44f8e5e875f0ad2ee117cb672c89"
+  }
+}

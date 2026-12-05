@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "max_combinational_cell_levels": 13,
+    "unresolved_cells": 0,
+    "method": "Unit depth per mapped combinational cell, flop Q/top inputs/constants as roots; includes clock/reset networks. Not timing."
+  },
+  "optimized": {
+    "max_combinational_cell_levels": 14,
+    "unresolved_cells": 0,
+    "method": "Unit depth per mapped combinational cell, flop Q/top inputs/constants as roots; includes clock/reset networks. Not timing."
+  }
+}

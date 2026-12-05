@@ -1,0 +1,22 @@
+// Copyright lowRISC contributors (OpenTitan project).
+// Licensed under the Apache License, Version 2.0, see LICENSE for details.
+// SPDX-License-Identifier: Apache-2.0
+
+{
+  testpoints: [
+    { name: compact_sel_csr
+      desc: '''Sweep all legal and illegal selector encodings with expected readback,
+               repeated writes, lock closure and attempted reopening. Cross direction,
+               legality, lock and acceptance; close per-selector legal bins against top masks.'''
+      stage: V2
+      tests: [chip_pinmux_compact_sel]
+    }
+    { name: compact_sel_index_valid
+      desc: '''Prove reset-aligned compact indices remain below the number of legal values.
+               Cover legal writes, ignored illegal writes and locking. Unused/fault-injected
+               indices are a separate contract and must not be excluded silently.'''
+      stage: V1
+      tests: [pinmux_assert]
+    }
+  ]
+}

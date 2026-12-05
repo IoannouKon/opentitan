@@ -1,0 +1,19 @@
+{
+  "yosys": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "sv2v": "sv2v v0.0.13",
+  "verilator": "Verilator 5.048 2026-04-26 rev vUNKNOWN-built20261204",
+  "fusesoc": "2.4.5",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "library_provenance": {
+    "repository": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+    "commit": "0a50d3f18e509052c9fc29a717d82c33e21db406",
+    "path": "flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+    "url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/0a50d3f18e509052c9fc29a717d82c33e21db406/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1"
+  },
+  "commercial_simulators": {
+    "vcs": "UNAVAILABLE",
+    "xrun": "UNAVAILABLE",
+    "dc_shell": "UNAVAILABLE"
+  }
+}

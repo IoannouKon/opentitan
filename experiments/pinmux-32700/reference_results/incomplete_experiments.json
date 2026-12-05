@@ -1,0 +1,18 @@
+{
+  "assertion_stripped_initial_bank": "INVALID; excluded",
+  "initial_VCD_alias_parser": "INVALID; excluded",
+  "generated_alias_history_monitor": "FAIL (verification/tool monitor; not an RTL verdict)",
+  "first_unrolled_monitor": "FAIL (missing zero-padding in verification mask, corrected; production already pads)",
+  "unbuffered_STA": "Electrical violations/extrapolation; not physical timing sign-off",
+  "direct_async_full_equivalence": {
+    "status": "INCONCLUSIVE",
+    "exit": 1,
+    "scope": "Prototype versus A2 full flattened generic Pinmux netlists, identical RTL state representation; not original/prototype equivalence, physical security equivalence or CDC verification. Unproven cells/tool limits count INCONCLUSIVE.",
+    "seconds": 15.137
+  },
+  "sampled_reset_full_equivalence": {
+    "status": "INCONCLUSIVE",
+    "scope": "Prototype versus A2, sampled-reset normalization, full flattened Pinmux generic netlists; not original/prototype equivalence or CDC/security sign-off.",
+    "reason": "Interrupted before completion. First direct attempt also lacked SAT support for async FF cells. No full-block proof obtained; retained component proofs and simulation are separate evidence."
+  }
+}

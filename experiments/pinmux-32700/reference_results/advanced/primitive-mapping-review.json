@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "identified_primitive_buffers": 77,
+    "aliased_input_output_pairs": 77
+  },
+  "optimized": {
+    "identified_primitive_buffers": 77,
+    "aliased_input_output_pairs": 77
+  }
+}

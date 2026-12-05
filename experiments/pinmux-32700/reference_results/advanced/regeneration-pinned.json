@@ -1,0 +1,26 @@
+{
+  "earlgrey": {
+    "exit": 0,
+    "generated_differences": [
+      "doc/interfaces.md",
+      "doc/registers.md"
+    ],
+    "status": "FAIL"
+  },
+  "darjeeling": {
+    "exit": 0,
+    "generated_differences": [
+      "doc/interfaces.md",
+      "doc/registers.md"
+    ],
+    "status": "FAIL"
+  },
+  "englishbreakfast": {
+    "exit": 0,
+    "generated_differences": [
+      "doc/interfaces.md",
+      "doc/registers.md"
+    ],
+    "status": "FAIL"
+  }
+}

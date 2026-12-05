@@ -1,0 +1,5 @@
+{
+  "advanced/candidate_dv/generated_docs.patch": "PASS git apply --check --unidiff-zero",
+  "advanced/candidate_dv/chip_csr_helper.patch": "PASS git apply --check --unidiff-zero",
+  "SVG_whitespace_normalization": "PASS equivalent parsed SVG structure/attributes"
+}

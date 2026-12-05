@@ -1,0 +1,3 @@
+design,flow,cell_area_um2,sequential_area_um2,combinational_area_um2,total_flip_flops,selector_flip_flops,standard_cells,mux_cells,nand2_area_um2,gate_equivalents,critical_path_delay,logic_depth
+baseline,independent Nangate45 Yosys area-driven; no timing constraints,29147.748,15858.92,13288.828,2981,1063,13497,2188,0.798,36526.0,NOT RUN,13
+optimized,independent Nangate45 Yosys area-driven; no timing constraints,24673.362,12331.76,12341.602,2318,400,12595,1539,0.798,30919.0,NOT RUN,14

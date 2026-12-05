@@ -1,0 +1,89 @@
+{
+  "A": {
+    "lint": "PASS",
+    "format": [
+      {
+        "file": "hw/top_darjeeling/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_earlgrey/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_englishbreakfast/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      }
+    ],
+    "diff_check": "PASS",
+    "diff_check_output": "",
+    "format_status": "PASS"
+  },
+  "B": {
+    "lint": "PASS",
+    "format": [
+      {
+        "file": "hw/top_earlgrey/ip_autogen/pinmux/rtl/pinmux.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      }
+    ],
+    "diff_check": "PASS",
+    "diff_check_output": "",
+    "format_status": "PASS"
+  },
+  "C": {
+    "lint": "PASS",
+    "format": [
+      {
+        "file": "hw/top_darjeeling/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_earlgrey/ip_autogen/pinmux/rtl/pinmux.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_earlgrey/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_englishbreakfast/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      }
+    ],
+    "diff_check": "PASS",
+    "diff_check_output": "",
+    "format_status": "PASS"
+  },
+  "A2": {
+    "lint": "PASS",
+    "format": [
+      {
+        "file": "hw/top_darjeeling/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_earlgrey/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      },
+      {
+        "file": "hw/top_englishbreakfast/ip_autogen/pinmux/rtl/pinmux_pkg.sv",
+        "status": "PASS",
+        "scope": "modified line ranges only; original generated formatting preserved"
+      }
+    ],
+    "diff_check": "PASS",
+    "diff_check_output": "",
+    "format_status": "PASS"
+  }
+}

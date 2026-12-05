@@ -1,0 +1,5 @@
+{
+  "status": "INCONCLUSIVE",
+  "scope": "Prototype versus A2, sampled-reset normalization, full flattened Pinmux generic netlists; not original/prototype equivalence or CDC/security sign-off.",
+  "reason": "Interrupted before completion. First direct attempt also lacked SAT support for async FF cells. No full-block proof obtained; retained component proofs and simulation are separate evidence."
+}
